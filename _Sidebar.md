@@ -12,11 +12,11 @@
 
 ## Skróty (praktyczne wejścia)
 
-- [Szybki start (5 minut)](Quick-Start) → (pełne) [01 — Szybki start](Docs-01-Szybki-Start)
-- [Dostęp do Moxy](Moxa-Access) → (pełne) [03 — Dostęp do Moxy](Docs-03-Dostep-Do-Moxy)
-- [Node-RED](Node-RED) → (pełne) [06 — Node-RED](Docs-06-Node-RED)
-- [Rozwiązywanie problemów](Troubleshooting) → (pełne) [07 — Rozwiązywanie problemów](Docs-07-Rozwiazywanie-Problemow)
-- [Protokół](Protocol) → (pełne) [08 — Protokół](Docs-08-Protokol)
+- [Szybki start (5 minut)](Quick-Start)
+- [Dostęp do Moxy](Moxa-Access)
+- [Node-RED](Node-RED)
+- [Rozwiązywanie problemów](Troubleshooting)
+- [Protokół](Protocol)
 - [Konfiguracja połączenia](Connection-Transport)
 - [Backup → odzyskanie konfiguracji](Backup-Recovery)
 
